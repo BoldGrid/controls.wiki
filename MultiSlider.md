@@ -23,7 +23,9 @@ The MultiSlider control allows you to specify initial values for any control pre
 ### Passing Multiple Defaults
 The defaults configuration option is an array so that you can pass in multiple defaults. If you need to set defaults for phone as configuration A and desktop as configuration B, you will want to pass in 2 objects in the defaults array.
 
-#### pedia
+### Parameters
+
+#### Media
 Since the Multislider control allows you to choose settings for multiple controls, the media key allows you to define the devices you would like to define the defaults on. You can pass 'base' only if you want to set the defaults for all devices, without breaking the relationship between them. This is the equivalent of CSS without a media query. For each device that you specify, the defaults will be set when the user customizes it.
 
 #### unit
