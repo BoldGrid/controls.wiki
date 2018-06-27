@@ -29,7 +29,8 @@ The defaults configuration option is an array so that you can pass in multiple d
 ### Unit
 Units controls the CSS units to be used for adding the CSS. The possible values are %, px, em. Not all controls support pixels, percentages and ems.
 
-## isLinked
+### isLinked
 Whether or not all sliders are tied together. This only affects the user experience, it has no impact on how the css will be output.
 
-#
+### Values
+This array of integers indicate the settings of the sliders. The keys match the name of a corresponding slider control.
