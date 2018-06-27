@@ -5,7 +5,7 @@ The MultiSlider control allows you to specify initial values for any control pre
 
 ## Example
 <pre>
-// Overriding Box Shadow
+// Overriding Box Shadow -- this will override all device defaults.
 defaults: [
  {
      media: [ 'base', 'phone', 'tablet', 'desktop', 'large' ],
@@ -16,7 +16,7 @@ defaults: [
      values: {
        'horizontal-position': 0,
        'vertical-position': 0,
-       'blur-radius': 0,
+       'blur-radius': 10,
        'spread-radius': 0
      }
    }
