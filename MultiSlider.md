@@ -5,12 +5,13 @@ The MultiSlider control allows you to specify initial values for any control pre
 
 ## Example
 <pre>
+// Overriding Box Shadow
 defaults: [
  {
      media: [ 'base', 'phone', 'tablet', 'desktop', 'large' ],
      unit: 'px',
      isLinked: false,
-     type: '',
+     type: 'inset',
      color: '#cecece',
      values: {
        'horizontal-position': 0,
