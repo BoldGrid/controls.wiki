@@ -20,17 +20,17 @@ The MultiSlider control allows you to specify initial values for any control pre
 ]`
 
 
-### Media
-Since the Multislider control allows you to choose settings for multiple controls, the media key allows you to define the devices you would like to define the defaults on. You can pass 'base' only if you want to set the defaults for all devices, without breaking the relationship between them. This is the equivalent of CSS without a media query. For each device that you specify, the defaults will be set when the user customizes it.
-
 ### Passing Multiple Defaults
 The defaults configuration option is an array so that you can pass in multiple defaults. If you need to set defaults for phone as configuration A and desktop as configuration B, you will want to pass in 2 objects in the defaults array.
 
-### Unit
+#### pedia
+Since the Multislider control allows you to choose settings for multiple controls, the media key allows you to define the devices you would like to define the defaults on. You can pass 'base' only if you want to set the defaults for all devices, without breaking the relationship between them. This is the equivalent of CSS without a media query. For each device that you specify, the defaults will be set when the user customizes it.
+
+#### unit
 Units controls the CSS units to be used for adding the CSS. The possible values are %, px, em. Not all controls support pixels, percentages and ems.
 
-### isLinked
+#### isLinked
 Whether or not all sliders are tied together. This only affects the user experience, it has no impact on how the css will be output.
 
-### Values
+#### values
 This array of integers indicate the settings of the sliders. The keys match the name of a corresponding slider control.
