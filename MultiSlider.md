@@ -29,7 +29,7 @@ The defaults configuration option is an array so that you can pass in multiple d
 ### Parameters
 
 #### Media
-Since the Multislider control allows you to choose settings for multiple controls, the media key allows you to define the devices you would like to set the defaults on. You can pass `[ 'base' ]' if you want to set the defaults for all devices, without breaking the relationship between them. This is the equivalent of CSS without a media query. For each device that you specify, the defaults will be set when the user customizes it.
+Since the Multislider control allows you to choose settings for multiple controls, the media key allows you to define the devices you would like to set the defaults on. You can pass `[ 'base' ]` if you want to set the defaults for all devices, without breaking the relationship between them. This is the equivalent of CSS without a media query. For each device that you specify, the defaults will be set when the user customizes it.
 
 #### unit
 Units controls the CSS units to be used for adding the CSS. The possible values are %, px, em. Not all controls support pixels, percentages and ems.
